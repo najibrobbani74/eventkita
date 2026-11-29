@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (hanya dipakai untuk capture screenshot, tidak termasuk aplikasi)
+node_modules/
+
+# Kredensial & file pribadi
+*.pem
+.env
+.env.*
+
+# Output script EC2
+laporan-server-*.txt
+
+# OS
+.DS_Store
+Thumbs.db

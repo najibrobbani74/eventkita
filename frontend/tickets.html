@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiket Saya — EventKita</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-screen="03 · Tiket Saya">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M3 9a2 2 0 0 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a2 2 0 0 1 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1Z"/>
+            <path d="M13 5v2M13 11v2M13 17v2"/>
+          </svg>
+        </span>
+        EventKita
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Jelajahi Event</a>
+        <a href="tickets.html">Tiket Saya</a>
+        <a href="organizer.html">Dashboard Panitia</a>
+      </nav>
+      <div class="nav-actions" data-auth-area></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <div>
+        <h1>Tiket Saya</h1>
+        <p>Semua tiket event yang pernah kamu daftarkan ada di sini.</p>
+      </div>
+      <a class="btn btn--primary" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        Cari Event Lain
+      </a>
+    </div>
+
+    <div class="tabs" id="ticket-tabs">
+      <button class="tab active" data-status="all">Semua <small id="count-all">0</small></button>
+      <button class="tab" data-status="active">Aktif <small id="count-active">0</small></button>
+      <button class="tab" data-status="checked_in">Sudah Check-in <small id="count-checked">0</small></button>
+      <button class="tab" data-status="cancelled">Dibatalkan <small id="count-cancelled">0</small></button>
+    </div>
+
+    <div class="tickets" id="ticket-list">
+      <div class="ticket" style="min-height:150px">
+        <div class="ticket-main"><div class="skeleton" style="width:62px;height:68px"></div>
+          <div style="flex:1"><div class="skeleton" style="height:18px;width:50%;margin-bottom:10px"></div>
+          <div class="skeleton" style="height:12px;width:40%"></div></div></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal QR -->
+  <div class="modal-backdrop" id="qr-modal">
+    <div class="modal">
+      <div class="modal-head">
+        <div><h3 id="qr-title">E-Ticket</h3><p id="qr-sub">Tunjukkan QR code ini kepada panitia.</p></div>
+        <button class="modal-close" data-close-modal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body center">
+        <div class="qr-large"><img id="qr-image" alt="QR tiket"></div>
+        <div class="ticket-code" id="qr-code" style="font-size:16px">TIX-XXXXXX</div>
+        <p class="small muted" style="margin:8px 0 0">Screenshot halaman ini sebagai cadangan.</p>
+      </div>
+      <div class="modal-foot" style="justify-content:center">
+        <button class="btn btn--secondary" data-close-modal>Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal batal -->
+  <div class="modal-backdrop" id="cancel-modal">
+    <div class="modal">
+      <div class="modal-head">
+        <div><h3>Batalkan pendaftaran?</h3><p>Tiket yang dibatalkan tidak dapat digunakan kembali.</p></div>
+        <button class="modal-close" data-close-modal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="small muted" style="margin:0">Kursi akan dikembalikan ke kuota event. Kamu masih bisa mendaftar ulang selama kuota tersedia.</p>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn--ghost" data-close-modal>Tidak, simpan tiket</button>
+        <button class="btn btn--danger" id="confirm-cancel">Ya, batalkan</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer" style="margin-top:60px">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark">🎟️</span> EventKita</a>
+        <div><small>Dibuat untuk Tugas 11 — Komputasi Awan dan Terdistribusi.</small></div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Jelajahi Event</a>
+        <a href="tickets.html">Tiket Saya</a>
+        <a href="organizer.html">Dashboard Panitia</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/tickets.js"></script>
+</body>
+</html>
