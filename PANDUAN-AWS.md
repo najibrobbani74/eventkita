@@ -200,14 +200,21 @@ halaman harga AWS):
 | Status free tier | ya / tidak |
 | Estimasi biaya | ..... |
 
-Perkiraan kasar (harga on-demand, dapat berubah — cek halaman resmi AWS):
+Perkiraan kasar (harga on-demand per November 2026, dapat berubah — cek
+halaman resmi AWS):
 
-- `t3.micro` Linux di Singapore: sekitar **USD 0,0104/jam**.
-- EBS gp3: sekitar **USD 0,08/GB-bulan**, sehingga 8 GiB ≈ **USD 0,64/bulan**
+- `t3.micro` Linux di Singapore: sekitar **USD 0,0132/jam** (USD 9,64/bulan
+  jika menyala terus).
+- EBS gp3: **USD 0,096/GB-bulan**, sehingga 8 GiB ≈ **USD 0,768/bulan**
   (dihitung prorata per jam).
-- Jika instance menyala 3 jam: 3 × 0,0104 ≈ **USD 0,031** + EBS prorata
-  ≈ **USD 0,003** → total di bawah **USD 0,05** (sekitar Rp800–Rp900).
-- Jika memakai free tier/voucher, biaya yang ditagihkan bisa **USD 0**.
+- Jika instance menyala 3 jam:
+  - compute = 3 × 0,0132 = **USD 0,0396**
+  - EBS = 0,768 × 3/720 = **USD 0,0032**
+  - total ≈ **USD 0,043** (sekitar Rp750 dengan kurs Rp17.500/USD).
+- Jika menyala 24 jam: 0,3168 + 0,0256 ≈ **USD 0,34** (sekitar Rp6.000).
+- Jika menyala sebulan penuh (730 jam): ≈ **USD 10,40** (sekitar Rp182.000).
+- Jika memakai free tier (750 jam `t3.micro`/`t2.micro` + 30 GiB EBS untuk akun
+  baru) atau voucher, biaya yang ditagihkan bisa **USD 0**.
 - Data transfer keluar hampir nol karena hanya SSH dan halaman uji.
 
 Tulis angka yang benar-benar muncul di akun kalian, jangan hanya menyalin

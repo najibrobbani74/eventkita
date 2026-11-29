@@ -4,6 +4,8 @@ Tugas 11 mata kuliah **CAK3EAB3 Komputasi Awan dan Terdistribusi**
 Kelompok **Cumulonimbus** — Kelas **IF-47-01**
 Program Studi S1 PJJ Informatika, Fakultas Informatika, Universitas Telkom.
 
+Repositori kode: **https://github.com/najibrobbani74/eventkita**
+
 Aplikasi ini adalah purwarupa platform pendaftaran event kampus. Mahasiswa dapat
 mencari event, mendaftar, dan menyimpan e-ticket berisi QR code. Panitia dapat
 memantau pendaftar, melakukan check-in, serta mengelola event.
