@@ -56,9 +56,10 @@ tugas-13/
 | `EVENTKITA_TOKEN_TTL_SECONDS` | `3600` | Masa berlaku token sesi |
 | `EVENTKITA_MAX_CONTENT_LENGTH` | `1000000` | Batas ukuran body request (byte) |
 
-Tidak ada nilai rahasia atau alamat environment yang ditulis di source. Nilai
-di atas diisi melalui shell, dashboard PaaS, atau secret manager — bukan lewat
-file yang ikut ter-commit.
+Tidak ada kredensial production atau alamat environment yang ditulis di source;
+akun demo pada `data.json` hanyalah data contoh. Nilai di atas diisi melalui
+shell, dashboard PaaS, atau secret manager — bukan lewat file yang ikut
+ter-commit.
 
 ## Menjalankan lokal
 
