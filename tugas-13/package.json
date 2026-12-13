@@ -1,0 +1,17 @@
+{
+  "name": "eventkita-frontend",
+  "version": "13.0.0",
+  "private": true,
+  "description": "Front-end statis EventKita; dependensi dan konfigurasi dikelola terpisah dari source.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "config": "node scripts/render-config.mjs",
+    "serve": "http-server public -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "http-server": "14.1.1"
+  }
+}

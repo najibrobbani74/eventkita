@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Kelompok — EventKita</title>
+  <meta name="description" content="Profil anggota Kelompok Cumulonimbus, IF-47-01, untuk Tugas 13 SaaS mata kuliah Komputasi Awan dan Terdistribusi.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/profil.css">
+</head>
+<body data-screen="Profil Kelompok">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M3 9a2 2 0 0 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a2 2 0 0 1 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1Z"/>
+            <path d="M13 5v2M13 11v2M13 17v2"/>
+          </svg>
+        </span>
+        EventKita
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Jelajahi Event</a>
+        <a href="tickets.html">Tiket Saya</a>
+        <a href="organizer.html">Dashboard Panitia</a>
+        <a href="profil.html">Profil Kelompok</a>
+      </nav>
+      <div class="nav-actions" data-auth-area></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="profile-hero">
+      <div class="container">
+        <span class="eyebrow">Tugas 13 · Software as a Service</span>
+        <h1>Kelompok <span>Cumulonimbus</span></h1>
+        <p class="profile-lead">
+          Halaman profil anggota untuk aplikasi <strong>EventKita</strong> — platform
+          pendaftaran event kampus yang dibangun pada Tugas 9 sampai 11 dan
+          dipakai sebagai studi kasus penerapan prinsip SaaS pada Tugas 13.
+        </p>
+        <div class="group-facts">
+          <div class="fact"><small>Kelas</small><strong>IF-47-01</strong></div>
+          <div class="fact"><small>Program Studi</small><strong>S1 PJJ Informatika</strong></div>
+          <div class="fact"><small>Mata Kuliah</small><strong>CAK3EAB3</strong></div>
+          <div class="fact"><small>Dosen</small><strong>Devira Anggi Maharani</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Anggota Kelompok</h2>
+            <p class="muted">Dua anggota, dua peran utama yang saling melengkapi.</p>
+          </div>
+          <span class="badge badge--blue"><i class="dot"></i>2 anggota</span>
+        </div>
+
+        <div class="member-grid">
+          <article class="member-card">
+            <div class="member-top">
+              <span class="member-avatar avatar--blue">MN</span>
+              <div>
+                <span class="role-tag">Ketua Kelompok</span>
+                <h3>Muhammad Najib Robbani</h3>
+                <p class="nim">NIM 103042580006</p>
+              </div>
+            </div>
+            <p class="member-desc">
+              Mengatur pembagian tugas dan jadwal, membangun REST API, lalu
+              menangani deployment aplikasi ke Vercel.
+            </p>
+            <div class="member-block">
+              <h4>Kontribusi</h4>
+              <ul class="check-list">
+                <li>Perancangan arsitektur dan alur data aplikasi</li>
+                <li>REST API Flask: event, pendaftaran, check-in, QR tiket</li>
+                <li>Integrasi front-end dengan API dan deployment Vercel</li>
+              </ul>
+            </div>
+            <div class="skill-row">
+              <span>Python</span><span>Flask</span><span>JavaScript</span><span>AWS</span>
+            </div>
+          </article>
+
+          <article class="member-card">
+            <div class="member-top">
+              <span class="member-avatar avatar--amber">AL</span>
+              <div>
+                <span class="role-tag role-tag--amber">Front-end &amp; UI/UX</span>
+                <h3>Aldrich Matthew Likaja</h3>
+                <p class="nim">NIM 103042310022</p>
+              </div>
+            </div>
+            <p class="member-desc">
+              Menyusun tampilan dan pengalaman pengguna, menjaga konsistensi
+              design system, serta menguji aplikasi di berbagai ukuran layar.
+            </p>
+            <div class="member-block">
+              <h4>Kontribusi</h4>
+              <ul class="check-list">
+                <li>Design system: warna, tipografi, komponen, dan grid</li>
+                <li>Halaman daftar event, detail, tiket, dan dashboard panitia</li>
+                <li>Halaman profil kelompok dan pengujian antarmuka</li>
+              </ul>
+            </div>
+            <div class="skill-row">
+              <span>HTML/CSS</span><span>UI Design</span><span>Figma</span><span>QA</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="stack-card">
+          <div class="stack-copy">
+            <span class="eyebrow eyebrow--plain">Tentang aplikasi</span>
+            <h2>EventKita</h2>
+            <p>
+              Mahasiswa dapat mencari event kampus, mendaftar, dan menyimpan
+              e-ticket berisi QR code. Panitia dapat memantau pendaftar,
+              melakukan check-in, dan mengelola event. Front-end statis dan
+              REST API Flask di-deploy bersama pada satu proyek Vercel.
+            </p>
+            <div class="stack-actions">
+              <a class="btn btn--primary" href="index.html">Buka Aplikasi
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="https://github.com/najibrobbani74/eventkita" target="_blank" rel="noreferrer">Repositori GitHub</a>
+            </div>
+          </div>
+          <div class="stack-grid">
+            <div class="stack-item"><strong>Front-end</strong><span>HTML · CSS · JavaScript</span></div>
+            <div class="stack-item"><strong>Back-end</strong><span>Python · Flask</span></div>
+            <div class="stack-item"><strong>Penyimpanan</strong><span>JSON (seed) · /tmp saat runtime</span></div>
+            <div class="stack-item"><strong>SaaS</strong><span>Flask · satu codebase</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark">🎟️</span> EventKita</a>
+        <div><small>Dibuat untuk Tugas 13 — Komputasi Awan dan Terdistribusi.</small></div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Jelajahi Event</a>
+        <a href="tickets.html">Tiket Saya</a>
+        <a href="organizer.html">Dashboard Panitia</a>
+        <a href="profil.html">Profil Kelompok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/runtime-config.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+</body>
+</html>

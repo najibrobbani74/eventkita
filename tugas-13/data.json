@@ -1,0 +1,2236 @@
+{
+  "events": [
+    {
+      "id": "evt-001",
+      "title": "Telkom Fest 2026",
+      "category": "Seni",
+      "venue": "Lapangan Rektorat Telkom University",
+      "date": "2026-11-28T19:00:00",
+      "quota": 100,
+      "price": 50000,
+      "organizer_id": "org-001",
+      "status": "closed",
+      "description": "Telkom Fest adalah puncak perayaan kreativitas mahasiswa Telkom University. Nikmati penampilan band kampus, tari tradisional, pameran karya, dan bazar UMKM dalam satu malam."
+    },
+    {
+      "id": "evt-002",
+      "title": "Hackathon IFEST 2026",
+      "category": "Kompetisi",
+      "venue": "Gedung TULT 0301",
+      "date": "2026-12-05T08:00:00",
+      "quota": 60,
+      "price": 0,
+      "organizer_id": "org-002",
+      "status": "open",
+      "description": "Kompetisi hackathon 24 jam untuk mahasiswa yang ingin membangun solusi digital bertema smart campus. Peserta akan dibimbing mentor dari industri dan memperebutkan total hadiah 15 juta rupiah."
+    },
+    {
+      "id": "evt-003",
+      "title": "Seminar Nasional AI & Cloud",
+      "category": "Seminar",
+      "venue": "Aula Fakultas Informatika",
+      "date": "2026-12-08T09:00:00",
+      "quota": 150,
+      "price": 25000,
+      "organizer_id": "org-001",
+      "status": "open",
+      "description": "Seminar nasional yang membahas tren kecerdasan artifisial dan komputasi awan bersama praktisi dari AWS, Google Cloud, dan akademisi. Cocok untuk mahasiswa yang ingin memperluas wawasan tentang karier di bidang cloud."
+    },
+    {
+      "id": "evt-004",
+      "title": "Workshop UI/UX untuk Pemula",
+      "category": "Workshop",
+      "venue": "Lab Desain 2, Gedung FRI",
+      "date": "2026-12-10T13:00:00",
+      "quota": 40,
+      "price": 15000,
+      "organizer_id": "org-002",
+      "status": "open",
+      "description": "Workshop praktik langsung membuat wireframe dan prototype menggunakan Figma. Peserta akan belajar dasar design thinking, design system, dan usability testing."
+    },
+    {
+      "id": "evt-005",
+      "title": "E-Sport Championship: Mobile Legends",
+      "category": "Kompetisi",
+      "venue": "GOR Telkom University",
+      "date": "2026-12-15T10:00:00",
+      "quota": 64,
+      "price": 30000,
+      "organizer_id": "org-001",
+      "status": "open",
+      "description": "Turnamen Mobile Legends antar fakultas dengan format best of three. Daftar sebagai tim (5 pemain + 1 cadangan) dan tunjukkan skill terbaikmu di panggung kampus."
+    },
+    {
+      "id": "evt-006",
+      "title": "Konser Orchestra Kampus",
+      "category": "Seni",
+      "venue": "Gedung Serbaguna Telkom University",
+      "date": "2026-12-20T18:30:00",
+      "quota": 200,
+      "price": 75000,
+      "organizer_id": "org-002",
+      "status": "open",
+      "description": "Malam konser orchestra mahasiswa dengan repertoar musik klasik dan aransemen lagu populer Indonesia. Acara ini merupakan kolaborasi Unit Kegiatan Mahasiswa Musik dan Paduan Suara."
+    }
+  ],
+  "attendees": [
+    {
+      "id": "att-001",
+      "name": "Muhammad Najib Robbani",
+      "nim": "103042580006",
+      "email": "mahasiswa@telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "081234567890",
+      "password": "password123"
+    },
+    {
+      "id": "att-002",
+      "name": "Luthfi Wijaya",
+      "nim": "103042580002",
+      "email": "luthfi.wijaya2@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "087672833322",
+      "password": "password123"
+    },
+    {
+      "id": "att-003",
+      "name": "Salsabila Permana",
+      "nim": "103042580003",
+      "email": "salsabila.permana3@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "087495899089",
+      "password": "password123"
+    },
+    {
+      "id": "att-004",
+      "name": "Maya Saputra",
+      "nim": "103042580004",
+      "email": "maya.saputra4@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "083828780614",
+      "password": "password123"
+    },
+    {
+      "id": "att-005",
+      "name": "Dimas Pratama",
+      "nim": "103042580005",
+      "email": "dimas.pratama5@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "088697632236",
+      "password": "password123"
+    },
+    {
+      "id": "att-006",
+      "name": "Yoga Halim",
+      "nim": "103042580006",
+      "email": "yoga.halim6@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "089155019145",
+      "password": "password123"
+    },
+    {
+      "id": "att-007",
+      "name": "Salsabila Setiawan",
+      "nim": "103042580007",
+      "email": "salsabila.setiawan7@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "087502377487",
+      "password": "password123"
+    },
+    {
+      "id": "att-008",
+      "name": "Olivia Kusuma",
+      "nim": "103042580008",
+      "email": "olivia.kusuma8@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "087704210434",
+      "password": "password123"
+    },
+    {
+      "id": "att-009",
+      "name": "Wulan Santoso",
+      "nim": "103042580009",
+      "email": "wulan.santoso9@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "084272328382",
+      "password": "password123"
+    },
+    {
+      "id": "att-010",
+      "name": "Hafiz Saputra",
+      "nim": "103042580010",
+      "email": "hafiz.saputra10@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "082434210114",
+      "password": "password123"
+    },
+    {
+      "id": "att-011",
+      "name": "Luthfi Anggraini",
+      "nim": "103042580011",
+      "email": "luthfi.anggraini11@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "082438208187",
+      "password": "password123"
+    },
+    {
+      "id": "att-012",
+      "name": "Putra Ramadhan",
+      "nim": "103042580012",
+      "email": "putra.ramadhan12@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "087891941475",
+      "password": "password123"
+    },
+    {
+      "id": "att-013",
+      "name": "Vino Lestari",
+      "nim": "103042580013",
+      "email": "vino.lestari13@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "089254961459",
+      "password": "password123"
+    },
+    {
+      "id": "att-014",
+      "name": "Luthfi Halim",
+      "nim": "103042580014",
+      "email": "luthfi.halim14@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "087373499694",
+      "password": "password123"
+    },
+    {
+      "id": "att-015",
+      "name": "Salsabila Anggraini",
+      "nim": "103042580015",
+      "email": "salsabila.anggraini15@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "084613925365",
+      "password": "password123"
+    },
+    {
+      "id": "att-016",
+      "name": "Maya Rahmawati",
+      "nim": "103042580016",
+      "email": "maya.rahmawati16@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "083396776660",
+      "password": "password123"
+    },
+    {
+      "id": "att-017",
+      "name": "Olivia Pratama",
+      "nim": "103042580017",
+      "email": "olivia.pratama17@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "081355519765",
+      "password": "password123"
+    },
+    {
+      "id": "att-018",
+      "name": "Intan Siregar",
+      "nim": "103042580018",
+      "email": "intan.siregar18@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "087165910558",
+      "password": "password123"
+    },
+    {
+      "id": "att-019",
+      "name": "Erlangga Saputra",
+      "nim": "103042580019",
+      "email": "erlangga.saputra19@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "089201217057",
+      "password": "password123"
+    },
+    {
+      "id": "att-020",
+      "name": "Erlangga Permana",
+      "nim": "103042580020",
+      "email": "erlangga.permana20@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "083477855988",
+      "password": "password123"
+    },
+    {
+      "id": "att-021",
+      "name": "Gita Santoso",
+      "nim": "103042580021",
+      "email": "gita.santoso21@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "083971210054",
+      "password": "password123"
+    },
+    {
+      "id": "att-022",
+      "name": "Farhan Rahmawati",
+      "nim": "103042580022",
+      "email": "farhan.rahmawati22@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "081549224465",
+      "password": "password123"
+    },
+    {
+      "id": "att-023",
+      "name": "Eka Santoso",
+      "nim": "103042580023",
+      "email": "eka.santoso23@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "085759189487",
+      "password": "password123"
+    },
+    {
+      "id": "att-024",
+      "name": "Ulfa Ramadhan",
+      "nim": "103042580024",
+      "email": "ulfa.ramadhan24@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "085583436725",
+      "password": "password123"
+    },
+    {
+      "id": "att-025",
+      "name": "Alya Hidayat",
+      "nim": "103042580025",
+      "email": "alya.hidayat25@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "081603178428",
+      "password": "password123"
+    },
+    {
+      "id": "att-026",
+      "name": "Yoga Siregar",
+      "nim": "103042580026",
+      "email": "yoga.siregar26@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "083436693848",
+      "password": "password123"
+    },
+    {
+      "id": "att-027",
+      "name": "Wulan Wijaya",
+      "nim": "103042580027",
+      "email": "wulan.wijaya27@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "084589617386",
+      "password": "password123"
+    },
+    {
+      "id": "att-028",
+      "name": "Erlangga Halim",
+      "nim": "103042580028",
+      "email": "erlangga.halim28@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "083671677003",
+      "password": "password123"
+    },
+    {
+      "id": "att-029",
+      "name": "Wulan Saputra",
+      "nim": "103042580029",
+      "email": "wulan.saputra29@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "081528916607",
+      "password": "password123"
+    },
+    {
+      "id": "att-030",
+      "name": "Citra Lestari",
+      "nim": "103042580030",
+      "email": "citra.lestari30@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "082321413367",
+      "password": "password123"
+    },
+    {
+      "id": "att-031",
+      "name": "Tegar Halim",
+      "nim": "103042580031",
+      "email": "tegar.halim31@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "088569569242",
+      "password": "password123"
+    },
+    {
+      "id": "att-032",
+      "name": "Tegar Wijaya",
+      "nim": "103042580032",
+      "email": "tegar.wijaya32@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "085787150125",
+      "password": "password123"
+    },
+    {
+      "id": "att-033",
+      "name": "Naufal Santoso",
+      "nim": "103042580033",
+      "email": "naufal.santoso33@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "088557960986",
+      "password": "password123"
+    },
+    {
+      "id": "att-034",
+      "name": "Tegar Nugroho",
+      "nim": "103042580034",
+      "email": "tegar.nugroho34@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "088674493017",
+      "password": "password123"
+    },
+    {
+      "id": "att-035",
+      "name": "Bella Pratama",
+      "nim": "103042580035",
+      "email": "bella.pratama35@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "085150306578",
+      "password": "password123"
+    },
+    {
+      "id": "att-036",
+      "name": "Arif Lestari",
+      "nim": "103042580036",
+      "email": "arif.lestari36@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "083157768051",
+      "password": "password123"
+    },
+    {
+      "id": "att-037",
+      "name": "Zahra Kusuma",
+      "nim": "103042580037",
+      "email": "zahra.kusuma37@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "088714841329",
+      "password": "password123"
+    },
+    {
+      "id": "att-038",
+      "name": "Farhan Wibowo",
+      "nim": "103042580038",
+      "email": "farhan.wibowo38@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "083524251386",
+      "password": "password123"
+    },
+    {
+      "id": "att-039",
+      "name": "Vino Wibowo",
+      "nim": "103042580039",
+      "email": "vino.wibowo39@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "089492191630",
+      "password": "password123"
+    },
+    {
+      "id": "att-040",
+      "name": "Ulfa Halim",
+      "nim": "103042580040",
+      "email": "ulfa.halim40@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "088213826432",
+      "password": "password123"
+    },
+    {
+      "id": "att-041",
+      "name": "Bagas Hidayat",
+      "nim": "103042580041",
+      "email": "bagas.hidayat41@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "082647993519",
+      "password": "password123"
+    },
+    {
+      "id": "att-042",
+      "name": "Yoga Ramadhan",
+      "nim": "103042580042",
+      "email": "yoga.ramadhan42@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "088691369345",
+      "password": "password123"
+    },
+    {
+      "id": "att-043",
+      "name": "Salsabila Lestari",
+      "nim": "103042580043",
+      "email": "salsabila.lestari43@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "083716643185",
+      "password": "password123"
+    },
+    {
+      "id": "att-044",
+      "name": "Dimas Siregar",
+      "nim": "103042580044",
+      "email": "dimas.siregar44@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "088886601263",
+      "password": "password123"
+    },
+    {
+      "id": "att-045",
+      "name": "Candra Ramadhan",
+      "nim": "103042580045",
+      "email": "candra.ramadhan45@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "088490315960",
+      "password": "password123"
+    },
+    {
+      "id": "att-046",
+      "name": "Luthfi Saputra",
+      "nim": "103042580046",
+      "email": "luthfi.saputra46@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "088761445647",
+      "password": "password123"
+    },
+    {
+      "id": "att-047",
+      "name": "Intan Firmansyah",
+      "nim": "103042580047",
+      "email": "intan.firmansyah47@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "086193506038",
+      "password": "password123"
+    },
+    {
+      "id": "att-048",
+      "name": "Candra Lestari",
+      "nim": "103042580048",
+      "email": "candra.lestari48@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "087186694044",
+      "password": "password123"
+    },
+    {
+      "id": "att-049",
+      "name": "Candra Saputra",
+      "nim": "103042580049",
+      "email": "candra.saputra49@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "087787279021",
+      "password": "password123"
+    },
+    {
+      "id": "att-050",
+      "name": "Alya Pratama",
+      "nim": "103042580050",
+      "email": "alya.pratama50@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "089015150286",
+      "password": "password123"
+    },
+    {
+      "id": "att-051",
+      "name": "Qonita Wibowo",
+      "nim": "103042580051",
+      "email": "qonita.wibowo51@student.telkomuniversity.ac.id",
+      "faculty": "Desain Komunikasi Visual",
+      "phone": "082262555971",
+      "password": "password123"
+    },
+    {
+      "id": "att-052",
+      "name": "Joko Ramadhan",
+      "nim": "103042580052",
+      "email": "joko.ramadhan52@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "087112115097",
+      "password": "password123"
+    },
+    {
+      "id": "att-053",
+      "name": "Putra Setiawan",
+      "nim": "103042580053",
+      "email": "putra.setiawan53@student.telkomuniversity.ac.id",
+      "faculty": "Rekayasa Industri",
+      "phone": "087499295573",
+      "password": "password123"
+    },
+    {
+      "id": "att-054",
+      "name": "Kirana Halim",
+      "nim": "103042580054",
+      "email": "kirana.halim54@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "089235565540",
+      "password": "password123"
+    },
+    {
+      "id": "att-055",
+      "name": "Farhan Anggraini",
+      "nim": "103042580055",
+      "email": "farhan.anggraini55@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "084990497769",
+      "password": "password123"
+    },
+    {
+      "id": "att-056",
+      "name": "Bagas Kusuma",
+      "nim": "103042580056",
+      "email": "bagas.kusuma56@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "087863092103",
+      "password": "password123"
+    },
+    {
+      "id": "att-057",
+      "name": "Alya Nugroho",
+      "nim": "103042580057",
+      "email": "alya.nugroho57@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "087700972380",
+      "password": "password123"
+    },
+    {
+      "id": "att-058",
+      "name": "Alya Anggraini",
+      "nim": "103042580058",
+      "email": "alya.anggraini58@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "088481220313",
+      "password": "password123"
+    },
+    {
+      "id": "att-059",
+      "name": "Ulfa Santoso",
+      "nim": "103042580059",
+      "email": "ulfa.santoso59@student.telkomuniversity.ac.id",
+      "faculty": "Informatika",
+      "phone": "087490759118",
+      "password": "password123"
+    },
+    {
+      "id": "att-060",
+      "name": "Dimas Wijaya",
+      "nim": "103042580060",
+      "email": "dimas.wijaya60@student.telkomuniversity.ac.id",
+      "faculty": "Ekonomi Bisnis",
+      "phone": "083651229201",
+      "password": "password123"
+    }
+  ],
+  "organizers": [
+    {
+      "id": "org-001",
+      "name": "BEM Fakultas Informatika",
+      "email": "panitia@telkomuniversity.ac.id",
+      "unit": "BEM FRI",
+      "password": "panitia123"
+    },
+    {
+      "id": "org-002",
+      "name": "Himpunan Mahasiswa Informatika",
+      "email": "hima@telkomuniversity.ac.id",
+      "unit": "HIMA IF",
+      "password": "hima123"
+    },
+    {
+      "id": "org-003",
+      "name": "Admin EventKita",
+      "email": "admin@telkomuniversity.ac.id",
+      "unit": "Administrator",
+      "password": "admin123"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "reg-001",
+      "event_id": "evt-001",
+      "attendee_id": "att-001",
+      "ticket_code": "TIX-GPLFJ6",
+      "status": "checked_in",
+      "registered_at": "2026-11-21T10:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-002",
+      "event_id": "evt-001",
+      "attendee_id": "att-002",
+      "ticket_code": "TIX-IZWH0S",
+      "status": "active",
+      "registered_at": "2026-11-21T16:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-003",
+      "event_id": "evt-001",
+      "attendee_id": "att-003",
+      "ticket_code": "TIX-WFUGCM",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T20:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-004",
+      "event_id": "evt-001",
+      "attendee_id": "att-004",
+      "ticket_code": "TIX-FU168W",
+      "status": "checked_in",
+      "registered_at": "2026-11-28T20:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-005",
+      "event_id": "evt-001",
+      "attendee_id": "att-005",
+      "ticket_code": "TIX-105BMU",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T08:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-006",
+      "event_id": "evt-001",
+      "attendee_id": "att-006",
+      "ticket_code": "TIX-2HGV1D",
+      "status": "checked_in",
+      "registered_at": "2026-11-27T13:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-007",
+      "event_id": "evt-001",
+      "attendee_id": "att-007",
+      "ticket_code": "TIX-04747H",
+      "status": "cancelled",
+      "registered_at": "2026-11-28T11:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-008",
+      "event_id": "evt-001",
+      "attendee_id": "att-008",
+      "ticket_code": "TIX-85UJKS",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T09:00:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-009",
+      "event_id": "evt-001",
+      "attendee_id": "att-009",
+      "ticket_code": "TIX-TCAQWM",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T16:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-010",
+      "event_id": "evt-001",
+      "attendee_id": "att-010",
+      "ticket_code": "TIX-XIM2CT",
+      "status": "checked_in",
+      "registered_at": "2026-11-24T17:30:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-011",
+      "event_id": "evt-001",
+      "attendee_id": "att-011",
+      "ticket_code": "TIX-10W5QC",
+      "status": "checked_in",
+      "registered_at": "2026-11-25T19:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-012",
+      "event_id": "evt-001",
+      "attendee_id": "att-012",
+      "ticket_code": "TIX-ZDBZM0",
+      "status": "checked_in",
+      "registered_at": "2026-11-23T13:00:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-013",
+      "event_id": "evt-001",
+      "attendee_id": "att-013",
+      "ticket_code": "TIX-V2EE4R",
+      "status": "active",
+      "registered_at": "2026-11-24T09:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-014",
+      "event_id": "evt-001",
+      "attendee_id": "att-014",
+      "ticket_code": "TIX-14MSAH",
+      "status": "checked_in",
+      "registered_at": "2026-11-23T17:00:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-015",
+      "event_id": "evt-001",
+      "attendee_id": "att-015",
+      "ticket_code": "TIX-N8X4NV",
+      "status": "checked_in",
+      "registered_at": "2026-11-23T14:00:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-016",
+      "event_id": "evt-001",
+      "attendee_id": "att-016",
+      "ticket_code": "TIX-0U8WAG",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T08:30:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-017",
+      "event_id": "evt-001",
+      "attendee_id": "att-017",
+      "ticket_code": "TIX-N7AC9D",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T14:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-018",
+      "event_id": "evt-001",
+      "attendee_id": "att-018",
+      "ticket_code": "TIX-RZ6WCE",
+      "status": "active",
+      "registered_at": "2026-11-23T12:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-019",
+      "event_id": "evt-001",
+      "attendee_id": "att-019",
+      "ticket_code": "TIX-230VFQ",
+      "status": "checked_in",
+      "registered_at": "2026-11-21T21:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-020",
+      "event_id": "evt-001",
+      "attendee_id": "att-020",
+      "ticket_code": "TIX-GYYLSB",
+      "status": "checked_in",
+      "registered_at": "2026-11-24T08:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-021",
+      "event_id": "evt-001",
+      "attendee_id": "att-021",
+      "ticket_code": "TIX-OFA110",
+      "status": "active",
+      "registered_at": "2026-11-22T19:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-022",
+      "event_id": "evt-001",
+      "attendee_id": "att-022",
+      "ticket_code": "TIX-IJY83Q",
+      "status": "active",
+      "registered_at": "2026-11-25T18:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-023",
+      "event_id": "evt-001",
+      "attendee_id": "att-023",
+      "ticket_code": "TIX-PIEBIH",
+      "status": "checked_in",
+      "registered_at": "2026-11-21T16:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-024",
+      "event_id": "evt-001",
+      "attendee_id": "att-024",
+      "ticket_code": "TIX-S095BK",
+      "status": "checked_in",
+      "registered_at": "2026-11-25T20:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-025",
+      "event_id": "evt-001",
+      "attendee_id": "att-025",
+      "ticket_code": "TIX-HJS453",
+      "status": "active",
+      "registered_at": "2026-11-28T21:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-026",
+      "event_id": "evt-001",
+      "attendee_id": "att-026",
+      "ticket_code": "TIX-2LA155",
+      "status": "active",
+      "registered_at": "2026-11-24T19:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-027",
+      "event_id": "evt-001",
+      "attendee_id": "att-027",
+      "ticket_code": "TIX-9TTZYC",
+      "status": "active",
+      "registered_at": "2026-11-24T17:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-028",
+      "event_id": "evt-001",
+      "attendee_id": "att-028",
+      "ticket_code": "TIX-ZGGCXV",
+      "status": "active",
+      "registered_at": "2026-11-22T18:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-029",
+      "event_id": "evt-001",
+      "attendee_id": "att-029",
+      "ticket_code": "TIX-WKC04U",
+      "status": "checked_in",
+      "registered_at": "2026-11-20T10:30:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-030",
+      "event_id": "evt-001",
+      "attendee_id": "att-030",
+      "ticket_code": "TIX-V0HNLO",
+      "status": "checked_in",
+      "registered_at": "2026-11-28T12:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-031",
+      "event_id": "evt-001",
+      "attendee_id": "att-031",
+      "ticket_code": "TIX-7VJ7XH",
+      "status": "checked_in",
+      "registered_at": "2026-11-25T10:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-032",
+      "event_id": "evt-001",
+      "attendee_id": "att-032",
+      "ticket_code": "TIX-O87U8N",
+      "status": "checked_in",
+      "registered_at": "2026-11-25T20:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-033",
+      "event_id": "evt-001",
+      "attendee_id": "att-033",
+      "ticket_code": "TIX-XYL5KM",
+      "status": "active",
+      "registered_at": "2026-11-28T14:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-034",
+      "event_id": "evt-001",
+      "attendee_id": "att-034",
+      "ticket_code": "TIX-98EQGI",
+      "status": "checked_in",
+      "registered_at": "2026-11-25T21:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-035",
+      "event_id": "evt-001",
+      "attendee_id": "att-035",
+      "ticket_code": "TIX-YHQ9WH",
+      "status": "checked_in",
+      "registered_at": "2026-11-24T14:30:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-036",
+      "event_id": "evt-001",
+      "attendee_id": "att-036",
+      "ticket_code": "TIX-OSQUCN",
+      "status": "active",
+      "registered_at": "2026-11-26T12:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-037",
+      "event_id": "evt-001",
+      "attendee_id": "att-037",
+      "ticket_code": "TIX-UHJLQV",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T12:00:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-038",
+      "event_id": "evt-001",
+      "attendee_id": "att-038",
+      "ticket_code": "TIX-CRNM55",
+      "status": "checked_in",
+      "registered_at": "2026-11-24T09:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-039",
+      "event_id": "evt-001",
+      "attendee_id": "att-039",
+      "ticket_code": "TIX-JG0TO0",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T20:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-040",
+      "event_id": "evt-001",
+      "attendee_id": "att-040",
+      "ticket_code": "TIX-O9F90T",
+      "status": "checked_in",
+      "registered_at": "2026-11-21T13:30:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-041",
+      "event_id": "evt-001",
+      "attendee_id": "att-041",
+      "ticket_code": "TIX-FU3NHF",
+      "status": "active",
+      "registered_at": "2026-11-27T16:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-042",
+      "event_id": "evt-001",
+      "attendee_id": "att-042",
+      "ticket_code": "TIX-4ODUTY",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T12:00:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-043",
+      "event_id": "evt-001",
+      "attendee_id": "att-043",
+      "ticket_code": "TIX-36O665",
+      "status": "checked_in",
+      "registered_at": "2026-11-21T12:30:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-044",
+      "event_id": "evt-001",
+      "attendee_id": "att-044",
+      "ticket_code": "TIX-PVNLMP",
+      "status": "active",
+      "registered_at": "2026-11-25T20:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-045",
+      "event_id": "evt-001",
+      "attendee_id": "att-045",
+      "ticket_code": "TIX-6QSMV9",
+      "status": "active",
+      "registered_at": "2026-11-20T13:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-046",
+      "event_id": "evt-001",
+      "attendee_id": "att-046",
+      "ticket_code": "TIX-UXLK5E",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T08:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-047",
+      "event_id": "evt-001",
+      "attendee_id": "att-047",
+      "ticket_code": "TIX-2SG5RV",
+      "status": "checked_in",
+      "registered_at": "2026-11-28T12:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-048",
+      "event_id": "evt-001",
+      "attendee_id": "att-048",
+      "ticket_code": "TIX-1EQYU3",
+      "status": "checked_in",
+      "registered_at": "2026-11-27T12:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-049",
+      "event_id": "evt-001",
+      "attendee_id": "att-049",
+      "ticket_code": "TIX-XOTCN4",
+      "status": "checked_in",
+      "registered_at": "2026-11-23T08:30:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-050",
+      "event_id": "evt-001",
+      "attendee_id": "att-050",
+      "ticket_code": "TIX-SR907P",
+      "status": "checked_in",
+      "registered_at": "2026-11-20T15:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-051",
+      "event_id": "evt-001",
+      "attendee_id": "att-051",
+      "ticket_code": "TIX-FIZ2LP",
+      "status": "checked_in",
+      "registered_at": "2026-11-21T08:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-052",
+      "event_id": "evt-001",
+      "attendee_id": "att-052",
+      "ticket_code": "TIX-87G9B8",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T15:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-053",
+      "event_id": "evt-001",
+      "attendee_id": "att-053",
+      "ticket_code": "TIX-KKPRUM",
+      "status": "checked_in",
+      "registered_at": "2026-11-27T16:45:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-054",
+      "event_id": "evt-001",
+      "attendee_id": "att-054",
+      "ticket_code": "TIX-R3QV7H",
+      "status": "checked_in",
+      "registered_at": "2026-11-25T11:30:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-055",
+      "event_id": "evt-001",
+      "attendee_id": "att-055",
+      "ticket_code": "TIX-OCIP2F",
+      "status": "checked_in",
+      "registered_at": "2026-11-26T13:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-056",
+      "event_id": "evt-001",
+      "attendee_id": "att-056",
+      "ticket_code": "TIX-GQ7KRX",
+      "status": "checked_in",
+      "registered_at": "2026-11-28T10:15:00",
+      "checked_in_at": "2026-11-28T18:45:00"
+    },
+    {
+      "id": "reg-057",
+      "event_id": "evt-001",
+      "attendee_id": "att-057",
+      "ticket_code": "TIX-LD6L9G",
+      "status": "active",
+      "registered_at": "2026-11-21T12:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-058",
+      "event_id": "evt-001",
+      "attendee_id": "att-058",
+      "ticket_code": "TIX-LF2RGT",
+      "status": "cancelled",
+      "registered_at": "2026-11-27T11:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-059",
+      "event_id": "evt-002",
+      "attendee_id": "att-016",
+      "ticket_code": "TIX-DTCEZ6",
+      "status": "active",
+      "registered_at": "2026-11-29T14:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-060",
+      "event_id": "evt-002",
+      "attendee_id": "att-028",
+      "ticket_code": "TIX-YY8O79",
+      "status": "active",
+      "registered_at": "2026-11-29T14:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-061",
+      "event_id": "evt-002",
+      "attendee_id": "att-035",
+      "ticket_code": "TIX-8LQZUV",
+      "status": "active",
+      "registered_at": "2026-11-29T09:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-062",
+      "event_id": "evt-002",
+      "attendee_id": "att-024",
+      "ticket_code": "TIX-F1PPAQ",
+      "status": "active",
+      "registered_at": "2026-11-24T16:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-063",
+      "event_id": "evt-002",
+      "attendee_id": "att-015",
+      "ticket_code": "TIX-Z8TMQE",
+      "status": "active",
+      "registered_at": "2026-11-26T18:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-064",
+      "event_id": "evt-002",
+      "attendee_id": "att-032",
+      "ticket_code": "TIX-WWF5QR",
+      "status": "active",
+      "registered_at": "2026-11-23T20:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-065",
+      "event_id": "evt-002",
+      "attendee_id": "att-026",
+      "ticket_code": "TIX-DQ5OG7",
+      "status": "active",
+      "registered_at": "2026-11-22T21:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-066",
+      "event_id": "evt-002",
+      "attendee_id": "att-057",
+      "ticket_code": "TIX-RM7RKK",
+      "status": "active",
+      "registered_at": "2026-11-22T13:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-067",
+      "event_id": "evt-002",
+      "attendee_id": "att-022",
+      "ticket_code": "TIX-GSQJZO",
+      "status": "active",
+      "registered_at": "2026-11-23T11:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-068",
+      "event_id": "evt-002",
+      "attendee_id": "att-060",
+      "ticket_code": "TIX-S7J3SC",
+      "status": "active",
+      "registered_at": "2026-11-20T09:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-069",
+      "event_id": "evt-002",
+      "attendee_id": "att-005",
+      "ticket_code": "TIX-M5YTQA",
+      "status": "active",
+      "registered_at": "2026-11-22T21:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-070",
+      "event_id": "evt-002",
+      "attendee_id": "att-006",
+      "ticket_code": "TIX-0GFVQ8",
+      "status": "active",
+      "registered_at": "2026-11-24T21:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-071",
+      "event_id": "evt-002",
+      "attendee_id": "att-034",
+      "ticket_code": "TIX-IP59MC",
+      "status": "active",
+      "registered_at": "2026-11-25T19:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-072",
+      "event_id": "evt-002",
+      "attendee_id": "att-020",
+      "ticket_code": "TIX-UOXOP5",
+      "status": "active",
+      "registered_at": "2026-11-18T13:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-073",
+      "event_id": "evt-002",
+      "attendee_id": "att-053",
+      "ticket_code": "TIX-1L3OC0",
+      "status": "active",
+      "registered_at": "2026-11-27T15:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-074",
+      "event_id": "evt-002",
+      "attendee_id": "att-009",
+      "ticket_code": "TIX-B16E5M",
+      "status": "active",
+      "registered_at": "2026-11-24T14:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-075",
+      "event_id": "evt-002",
+      "attendee_id": "att-023",
+      "ticket_code": "TIX-P57A9S",
+      "status": "active",
+      "registered_at": "2026-11-26T15:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-076",
+      "event_id": "evt-002",
+      "attendee_id": "att-004",
+      "ticket_code": "TIX-76YODN",
+      "status": "active",
+      "registered_at": "2026-11-23T11:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-077",
+      "event_id": "evt-002",
+      "attendee_id": "att-056",
+      "ticket_code": "TIX-5Z8ZI0",
+      "status": "active",
+      "registered_at": "2026-11-25T13:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-078",
+      "event_id": "evt-002",
+      "attendee_id": "att-058",
+      "ticket_code": "TIX-V8GX6Y",
+      "status": "active",
+      "registered_at": "2026-11-26T12:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-079",
+      "event_id": "evt-002",
+      "attendee_id": "att-038",
+      "ticket_code": "TIX-DNDQQL",
+      "status": "cancelled",
+      "registered_at": "2026-11-28T13:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-080",
+      "event_id": "evt-002",
+      "attendee_id": "att-037",
+      "ticket_code": "TIX-9IPGIX",
+      "status": "cancelled",
+      "registered_at": "2026-11-22T21:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-081",
+      "event_id": "evt-003",
+      "attendee_id": "att-015",
+      "ticket_code": "TIX-6OY3IK",
+      "status": "active",
+      "registered_at": "2026-11-29T10:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-082",
+      "event_id": "evt-003",
+      "attendee_id": "att-029",
+      "ticket_code": "TIX-VA7M92",
+      "status": "active",
+      "registered_at": "2026-11-29T10:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-083",
+      "event_id": "evt-003",
+      "attendee_id": "att-028",
+      "ticket_code": "TIX-71491B",
+      "status": "active",
+      "registered_at": "2026-11-29T10:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-084",
+      "event_id": "evt-003",
+      "attendee_id": "att-052",
+      "ticket_code": "TIX-C9DDGN",
+      "status": "active",
+      "registered_at": "2026-11-24T15:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-085",
+      "event_id": "evt-003",
+      "attendee_id": "att-012",
+      "ticket_code": "TIX-C8HBVQ",
+      "status": "active",
+      "registered_at": "2026-11-26T15:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-086",
+      "event_id": "evt-003",
+      "attendee_id": "att-042",
+      "ticket_code": "TIX-HW4AR3",
+      "status": "active",
+      "registered_at": "2026-11-20T15:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-087",
+      "event_id": "evt-003",
+      "attendee_id": "att-057",
+      "ticket_code": "TIX-QX3D5C",
+      "status": "active",
+      "registered_at": "2026-11-21T14:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-088",
+      "event_id": "evt-003",
+      "attendee_id": "att-021",
+      "ticket_code": "TIX-NXMOJN",
+      "status": "active",
+      "registered_at": "2026-11-26T15:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-089",
+      "event_id": "evt-003",
+      "attendee_id": "att-053",
+      "ticket_code": "TIX-8G5MCJ",
+      "status": "active",
+      "registered_at": "2026-11-23T19:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-090",
+      "event_id": "evt-003",
+      "attendee_id": "att-009",
+      "ticket_code": "TIX-XJV8XI",
+      "status": "active",
+      "registered_at": "2026-11-21T10:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-091",
+      "event_id": "evt-003",
+      "attendee_id": "att-025",
+      "ticket_code": "TIX-ULYBG1",
+      "status": "active",
+      "registered_at": "2026-11-24T19:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-092",
+      "event_id": "evt-003",
+      "attendee_id": "att-016",
+      "ticket_code": "TIX-EGIGEN",
+      "status": "active",
+      "registered_at": "2026-11-26T08:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-093",
+      "event_id": "evt-003",
+      "attendee_id": "att-004",
+      "ticket_code": "TIX-GE94BH",
+      "status": "active",
+      "registered_at": "2026-11-27T10:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-094",
+      "event_id": "evt-003",
+      "attendee_id": "att-020",
+      "ticket_code": "TIX-IIROID",
+      "status": "active",
+      "registered_at": "2026-11-25T14:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-095",
+      "event_id": "evt-003",
+      "attendee_id": "att-010",
+      "ticket_code": "TIX-9BEP61",
+      "status": "active",
+      "registered_at": "2026-11-24T16:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-096",
+      "event_id": "evt-003",
+      "attendee_id": "att-039",
+      "ticket_code": "TIX-WPWRMC",
+      "status": "active",
+      "registered_at": "2026-11-26T12:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-097",
+      "event_id": "evt-003",
+      "attendee_id": "att-032",
+      "ticket_code": "TIX-D7TT1V",
+      "status": "active",
+      "registered_at": "2026-11-22T08:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-098",
+      "event_id": "evt-003",
+      "attendee_id": "att-007",
+      "ticket_code": "TIX-QL7KMB",
+      "status": "active",
+      "registered_at": "2026-11-26T16:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-099",
+      "event_id": "evt-003",
+      "attendee_id": "att-038",
+      "ticket_code": "TIX-Q04ADV",
+      "status": "active",
+      "registered_at": "2026-11-22T17:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-100",
+      "event_id": "evt-003",
+      "attendee_id": "att-027",
+      "ticket_code": "TIX-VNQVHJ",
+      "status": "active",
+      "registered_at": "2026-11-20T17:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-101",
+      "event_id": "evt-003",
+      "attendee_id": "att-045",
+      "ticket_code": "TIX-YVMQR3",
+      "status": "active",
+      "registered_at": "2026-11-27T11:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-102",
+      "event_id": "evt-003",
+      "attendee_id": "att-014",
+      "ticket_code": "TIX-0YMCUC",
+      "status": "active",
+      "registered_at": "2026-11-22T21:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-103",
+      "event_id": "evt-003",
+      "attendee_id": "att-003",
+      "ticket_code": "TIX-RP42IG",
+      "status": "active",
+      "registered_at": "2026-11-19T19:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-104",
+      "event_id": "evt-003",
+      "attendee_id": "att-005",
+      "ticket_code": "TIX-SCQXXX",
+      "status": "active",
+      "registered_at": "2026-11-25T10:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-105",
+      "event_id": "evt-003",
+      "attendee_id": "att-037",
+      "ticket_code": "TIX-F4863V",
+      "status": "active",
+      "registered_at": "2026-11-26T17:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-106",
+      "event_id": "evt-003",
+      "attendee_id": "att-040",
+      "ticket_code": "TIX-SH21QP",
+      "status": "active",
+      "registered_at": "2026-11-21T19:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-107",
+      "event_id": "evt-003",
+      "attendee_id": "att-023",
+      "ticket_code": "TIX-CKCT05",
+      "status": "active",
+      "registered_at": "2026-11-28T11:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-108",
+      "event_id": "evt-003",
+      "attendee_id": "att-033",
+      "ticket_code": "TIX-RN6CUR",
+      "status": "active",
+      "registered_at": "2026-11-28T10:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-109",
+      "event_id": "evt-003",
+      "attendee_id": "att-058",
+      "ticket_code": "TIX-O7LLHZ",
+      "status": "active",
+      "registered_at": "2026-11-21T13:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-110",
+      "event_id": "evt-003",
+      "attendee_id": "att-049",
+      "ticket_code": "TIX-68RL6A",
+      "status": "active",
+      "registered_at": "2026-11-17T18:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-111",
+      "event_id": "evt-003",
+      "attendee_id": "att-030",
+      "ticket_code": "TIX-T0XVPS",
+      "status": "active",
+      "registered_at": "2026-11-27T11:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-112",
+      "event_id": "evt-003",
+      "attendee_id": "att-034",
+      "ticket_code": "TIX-XNIW6B",
+      "status": "active",
+      "registered_at": "2026-11-24T15:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-113",
+      "event_id": "evt-003",
+      "attendee_id": "att-043",
+      "ticket_code": "TIX-ZFFE90",
+      "status": "active",
+      "registered_at": "2026-11-25T21:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-114",
+      "event_id": "evt-003",
+      "attendee_id": "att-047",
+      "ticket_code": "TIX-LK2ENX",
+      "status": "cancelled",
+      "registered_at": "2026-11-28T18:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-115",
+      "event_id": "evt-003",
+      "attendee_id": "att-054",
+      "ticket_code": "TIX-5E95MD",
+      "status": "cancelled",
+      "registered_at": "2026-11-28T08:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-116",
+      "event_id": "evt-004",
+      "attendee_id": "att-045",
+      "ticket_code": "TIX-71AIL5",
+      "status": "active",
+      "registered_at": "2026-11-29T20:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-117",
+      "event_id": "evt-004",
+      "attendee_id": "att-049",
+      "ticket_code": "TIX-0XBA3N",
+      "status": "active",
+      "registered_at": "2026-11-29T12:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-118",
+      "event_id": "evt-004",
+      "attendee_id": "att-056",
+      "ticket_code": "TIX-R7T0LU",
+      "status": "active",
+      "registered_at": "2026-11-29T09:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-119",
+      "event_id": "evt-004",
+      "attendee_id": "att-035",
+      "ticket_code": "TIX-9ON32L",
+      "status": "active",
+      "registered_at": "2026-11-27T11:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-120",
+      "event_id": "evt-004",
+      "attendee_id": "att-033",
+      "ticket_code": "TIX-GZDXD2",
+      "status": "active",
+      "registered_at": "2026-11-18T08:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-121",
+      "event_id": "evt-004",
+      "attendee_id": "att-015",
+      "ticket_code": "TIX-VNXAWO",
+      "status": "active",
+      "registered_at": "2026-11-27T11:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-122",
+      "event_id": "evt-004",
+      "attendee_id": "att-034",
+      "ticket_code": "TIX-VPYDHI",
+      "status": "active",
+      "registered_at": "2026-11-22T20:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-123",
+      "event_id": "evt-004",
+      "attendee_id": "att-009",
+      "ticket_code": "TIX-2535KC",
+      "status": "active",
+      "registered_at": "2026-11-23T14:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-124",
+      "event_id": "evt-004",
+      "attendee_id": "att-040",
+      "ticket_code": "TIX-1K798O",
+      "status": "active",
+      "registered_at": "2026-11-23T15:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-125",
+      "event_id": "evt-004",
+      "attendee_id": "att-021",
+      "ticket_code": "TIX-CWTP4P",
+      "status": "active",
+      "registered_at": "2026-11-26T20:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-126",
+      "event_id": "evt-004",
+      "attendee_id": "att-055",
+      "ticket_code": "TIX-YN5BUP",
+      "status": "active",
+      "registered_at": "2026-11-20T11:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-127",
+      "event_id": "evt-004",
+      "attendee_id": "att-019",
+      "ticket_code": "TIX-7OBZC6",
+      "status": "active",
+      "registered_at": "2026-11-26T17:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-128",
+      "event_id": "evt-004",
+      "attendee_id": "att-051",
+      "ticket_code": "TIX-UW63CL",
+      "status": "active",
+      "registered_at": "2026-11-25T20:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-129",
+      "event_id": "evt-004",
+      "attendee_id": "att-052",
+      "ticket_code": "TIX-QRYBG7",
+      "status": "active",
+      "registered_at": "2026-11-22T16:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-130",
+      "event_id": "evt-004",
+      "attendee_id": "att-043",
+      "ticket_code": "TIX-0QWRJ5",
+      "status": "active",
+      "registered_at": "2026-11-26T20:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-131",
+      "event_id": "evt-004",
+      "attendee_id": "att-020",
+      "ticket_code": "TIX-8JTSC1",
+      "status": "active",
+      "registered_at": "2026-11-25T13:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-132",
+      "event_id": "evt-004",
+      "attendee_id": "att-030",
+      "ticket_code": "TIX-29AQS4",
+      "status": "active",
+      "registered_at": "2026-11-28T12:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-133",
+      "event_id": "evt-004",
+      "attendee_id": "att-046",
+      "ticket_code": "TIX-Z03DS5",
+      "status": "active",
+      "registered_at": "2026-11-21T09:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-134",
+      "event_id": "evt-005",
+      "attendee_id": "att-059",
+      "ticket_code": "TIX-M9DVFR",
+      "status": "active",
+      "registered_at": "2026-11-29T16:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-135",
+      "event_id": "evt-005",
+      "attendee_id": "att-012",
+      "ticket_code": "TIX-20O5NQ",
+      "status": "active",
+      "registered_at": "2026-11-29T17:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-136",
+      "event_id": "evt-005",
+      "attendee_id": "att-002",
+      "ticket_code": "TIX-YTLKTB",
+      "status": "active",
+      "registered_at": "2026-11-29T08:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-137",
+      "event_id": "evt-005",
+      "attendee_id": "att-009",
+      "ticket_code": "TIX-F19O9A",
+      "status": "active",
+      "registered_at": "2026-11-22T16:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-138",
+      "event_id": "evt-005",
+      "attendee_id": "att-050",
+      "ticket_code": "TIX-31F67D",
+      "status": "active",
+      "registered_at": "2026-11-23T20:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-139",
+      "event_id": "evt-005",
+      "attendee_id": "att-033",
+      "ticket_code": "TIX-YSVTZ5",
+      "status": "active",
+      "registered_at": "2026-11-25T09:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-140",
+      "event_id": "evt-005",
+      "attendee_id": "att-021",
+      "ticket_code": "TIX-T5HU7V",
+      "status": "active",
+      "registered_at": "2026-11-28T13:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-141",
+      "event_id": "evt-005",
+      "attendee_id": "att-043",
+      "ticket_code": "TIX-AB5639",
+      "status": "active",
+      "registered_at": "2026-11-22T12:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-142",
+      "event_id": "evt-005",
+      "attendee_id": "att-027",
+      "ticket_code": "TIX-IEGXNR",
+      "status": "active",
+      "registered_at": "2026-11-23T21:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-143",
+      "event_id": "evt-005",
+      "attendee_id": "att-011",
+      "ticket_code": "TIX-SXUNMN",
+      "status": "active",
+      "registered_at": "2026-11-27T21:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-144",
+      "event_id": "evt-005",
+      "attendee_id": "att-018",
+      "ticket_code": "TIX-KN4XTK",
+      "status": "active",
+      "registered_at": "2026-11-28T21:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-145",
+      "event_id": "evt-005",
+      "attendee_id": "att-040",
+      "ticket_code": "TIX-YHH0AB",
+      "status": "active",
+      "registered_at": "2026-11-25T11:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-146",
+      "event_id": "evt-006",
+      "attendee_id": "att-002",
+      "ticket_code": "TIX-GK9CJ4",
+      "status": "active",
+      "registered_at": "2026-11-29T20:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-147",
+      "event_id": "evt-006",
+      "attendee_id": "att-048",
+      "ticket_code": "TIX-036076",
+      "status": "active",
+      "registered_at": "2026-11-29T14:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-148",
+      "event_id": "evt-006",
+      "attendee_id": "att-035",
+      "ticket_code": "TIX-6RL1HH",
+      "status": "active",
+      "registered_at": "2026-11-29T19:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-149",
+      "event_id": "evt-006",
+      "attendee_id": "att-031",
+      "ticket_code": "TIX-OZCJEL",
+      "status": "active",
+      "registered_at": "2026-11-24T13:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-150",
+      "event_id": "evt-006",
+      "attendee_id": "att-033",
+      "ticket_code": "TIX-SD21B9",
+      "status": "active",
+      "registered_at": "2026-11-25T08:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-151",
+      "event_id": "evt-006",
+      "attendee_id": "att-024",
+      "ticket_code": "TIX-HCG8H8",
+      "status": "active",
+      "registered_at": "2026-11-26T11:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-152",
+      "event_id": "evt-006",
+      "attendee_id": "att-043",
+      "ticket_code": "TIX-JT64AF",
+      "status": "active",
+      "registered_at": "2026-11-25T21:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-153",
+      "event_id": "evt-006",
+      "attendee_id": "att-053",
+      "ticket_code": "TIX-4LNNVF",
+      "status": "active",
+      "registered_at": "2026-11-28T21:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-154",
+      "event_id": "evt-006",
+      "attendee_id": "att-026",
+      "ticket_code": "TIX-32BC53",
+      "status": "active",
+      "registered_at": "2026-11-21T11:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-155",
+      "event_id": "evt-006",
+      "attendee_id": "att-051",
+      "ticket_code": "TIX-U1XKS0",
+      "status": "active",
+      "registered_at": "2026-11-25T20:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-156",
+      "event_id": "evt-006",
+      "attendee_id": "att-056",
+      "ticket_code": "TIX-S3VY7T",
+      "status": "active",
+      "registered_at": "2026-11-25T21:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-157",
+      "event_id": "evt-006",
+      "attendee_id": "att-005",
+      "ticket_code": "TIX-V2AJPW",
+      "status": "active",
+      "registered_at": "2026-11-25T11:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-158",
+      "event_id": "evt-006",
+      "attendee_id": "att-049",
+      "ticket_code": "TIX-F4UGUA",
+      "status": "active",
+      "registered_at": "2026-11-23T14:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-159",
+      "event_id": "evt-006",
+      "attendee_id": "att-036",
+      "ticket_code": "TIX-R8PICD",
+      "status": "active",
+      "registered_at": "2026-11-26T12:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-160",
+      "event_id": "evt-006",
+      "attendee_id": "att-019",
+      "ticket_code": "TIX-7TG51M",
+      "status": "active",
+      "registered_at": "2026-11-25T19:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-161",
+      "event_id": "evt-006",
+      "attendee_id": "att-025",
+      "ticket_code": "TIX-Z3LRSC",
+      "status": "active",
+      "registered_at": "2026-11-21T17:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-162",
+      "event_id": "evt-006",
+      "attendee_id": "att-052",
+      "ticket_code": "TIX-SVB5YR",
+      "status": "active",
+      "registered_at": "2026-11-23T18:45:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-163",
+      "event_id": "evt-006",
+      "attendee_id": "att-041",
+      "ticket_code": "TIX-HAY89X",
+      "status": "active",
+      "registered_at": "2026-11-25T19:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-164",
+      "event_id": "evt-006",
+      "attendee_id": "att-022",
+      "ticket_code": "TIX-M2687J",
+      "status": "active",
+      "registered_at": "2026-11-25T11:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-165",
+      "event_id": "evt-006",
+      "attendee_id": "att-038",
+      "ticket_code": "TIX-4ZX1SZ",
+      "status": "active",
+      "registered_at": "2026-11-26T10:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-166",
+      "event_id": "evt-006",
+      "attendee_id": "att-013",
+      "ticket_code": "TIX-W8Q0WY",
+      "status": "active",
+      "registered_at": "2026-11-22T12:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-167",
+      "event_id": "evt-006",
+      "attendee_id": "att-008",
+      "ticket_code": "TIX-DCY82U",
+      "status": "active",
+      "registered_at": "2026-11-24T08:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-168",
+      "event_id": "evt-006",
+      "attendee_id": "att-040",
+      "ticket_code": "TIX-YYOYOX",
+      "status": "active",
+      "registered_at": "2026-11-27T08:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-169",
+      "event_id": "evt-006",
+      "attendee_id": "att-042",
+      "ticket_code": "TIX-8H0ZQX",
+      "status": "active",
+      "registered_at": "2026-11-23T14:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-170",
+      "event_id": "evt-006",
+      "attendee_id": "att-034",
+      "ticket_code": "TIX-V1K6K0",
+      "status": "active",
+      "registered_at": "2026-11-19T19:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-171",
+      "event_id": "evt-006",
+      "attendee_id": "att-018",
+      "ticket_code": "TIX-QWD5PG",
+      "status": "active",
+      "registered_at": "2026-11-23T21:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-172",
+      "event_id": "evt-006",
+      "attendee_id": "att-011",
+      "ticket_code": "TIX-E1597Y",
+      "status": "active",
+      "registered_at": "2026-11-25T13:15:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-173",
+      "event_id": "evt-006",
+      "attendee_id": "att-050",
+      "ticket_code": "TIX-3NY4VP",
+      "status": "active",
+      "registered_at": "2026-11-25T14:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-174",
+      "event_id": "evt-006",
+      "attendee_id": "att-027",
+      "ticket_code": "TIX-ZYGXAA",
+      "status": "active",
+      "registered_at": "2026-11-25T11:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-175",
+      "event_id": "evt-006",
+      "attendee_id": "att-020",
+      "ticket_code": "TIX-H2V3P1",
+      "status": "cancelled",
+      "registered_at": "2026-11-19T20:00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-176",
+      "event_id": "evt-003",
+      "attendee_id": "att-001",
+      "ticket_code": "TIX-R2YUKX",
+      "status": "active",
+      "registered_at": "2026-11-26T13:30:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "reg-177",
+      "event_id": "evt-006",
+      "attendee_id": "att-001",
+      "ticket_code": "TIX-WOVQ0C",
+      "status": "cancelled",
+      "registered_at": "2026-11-27T20:15:00",
+      "checked_in_at": null
+    }
+  ]
+}
